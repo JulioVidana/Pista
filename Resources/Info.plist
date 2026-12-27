@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>es</string>
+	<key>CFBundleDisplayName</key>
+	<string>Pista</string>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeIconFile</key>
+			<string>Proyecto</string>
+			<key>CFBundleTypeName</key>
+			<string>Proyecto de Pista</string>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>LSHandlerRank</key>
+			<string>Owner</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>io.github.juliovidana.pista.project</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeIconFile</key>
+			<string>Proyecto</string>
+			<key>CFBundleTypeName</key>
+			<string>Proyecto de Descarga Audio</string>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>LSHandlerRank</key>
+			<string>Default</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>local.descarga-audio.project</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleExecutable</key>
+	<string>Pista</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIconName</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>io.github.juliovidana.pista</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>es</string>
+	</array>
+	<key>CFBundleName</key>
+	<string>Pista</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.0</string>
+	<key>CFBundleVersion</key>
+	<string>8</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.music</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Para abrir los audios y proyectos que elijas en el Escritorio.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Para guardar tus descargas, proyectos y exportaciones en la carpeta «Pista».</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Para abrir los audios que elijas y guardar ahí tus descargas si eliges esa carpeta.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSHumanReadableCopyright</key>
+	<string>Usa yt-dlp, FFmpeg y Deno.</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>Para abrir y guardar tus audios y proyectos en el disco que elijas.</string>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.json</string>
+			</array>
+			<key>UTTypeDescription</key>
+			<string>Proyecto de Pista</string>
+			<key>UTTypeIconFile</key>
+			<string>Proyecto</string>
+			<key>UTTypeIdentifier</key>
+			<string>io.github.juliovidana.pista.project</string>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>pista</string>
+				</array>
+			</dict>
+		</dict>
+	</array>
+	<key>UTImportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.json</string>
+			</array>
+			<key>UTTypeDescription</key>
+			<string>Proyecto de Descarga Audio</string>
+			<key>UTTypeIconFile</key>
+			<string>Proyecto</string>
+			<key>UTTypeIdentifier</key>
+			<string>local.descarga-audio.project</string>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>descargaaudio</string>
+				</array>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>
