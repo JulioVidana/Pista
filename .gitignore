@@ -1,0 +1,30 @@
+# Compilación
+.build/
+dist/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Modelos, funciones de Metal y herramientas: se descargan, no se guardan aquí
+*.safetensors
+*.metallib
+modelos/
+
+# Audio y proyectos
+*.wav
+*.mp3
+*.m4a
+*.caf
+*.f32
+*.pista
+*.descargaaudio
+
+# Archivos de trabajo
+respaldo-*/
+*.zip
+*.diff
+*.patch
+*.log
